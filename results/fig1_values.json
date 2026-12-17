@@ -96,49 +96,49 @@
   "deltaA_circular": 0.1147
  },
  {
-  "data": "2018 HUB",
+  "data": "2018 Hub",
   "encoder": "GE2E",
   "deltaA_independent": -0.0266,
   "deltaA_circular": 0.0683
  },
  {
-  "data": "2018 HUB",
+  "data": "2018 Hub",
   "encoder": "ECAPA",
   "deltaA_independent": -0.0378,
   "deltaA_circular": 0.0442
  },
  {
-  "data": "2018 HUB",
+  "data": "2018 Hub",
   "encoder": "ResNet34",
   "deltaA_independent": -0.0344,
   "deltaA_circular": 0.0397
  },
  {
-  "data": "2018 HUB",
+  "data": "2018 Hub",
   "encoder": "x-vector",
   "deltaA_independent": -0.0557,
   "deltaA_circular": 0.0031
  },
  {
-  "data": "2018 SPOKE",
+  "data": "2018 Spoke",
   "encoder": "GE2E",
   "deltaA_independent": -0.0663,
   "deltaA_circular": 0.0074
  },
  {
-  "data": "2018 SPOKE",
+  "data": "2018 Spoke",
   "encoder": "ECAPA",
   "deltaA_independent": -0.0574,
   "deltaA_circular": 0.0097
  },
  {
-  "data": "2018 SPOKE",
+  "data": "2018 Spoke",
   "encoder": "ResNet34",
   "deltaA_independent": -0.0689,
   "deltaA_circular": 0.0109
  },
  {
-  "data": "2018 SPOKE",
+  "data": "2018 Spoke",
   "encoder": "x-vector",
   "deltaA_independent": -0.0683,
   "deltaA_circular": 0.0055
